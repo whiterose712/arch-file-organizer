@@ -10,13 +10,13 @@ downloads_path = Path('/home/wrose/Downloads/')
 list = downloads_path.iterdir()
 for item in list:
     if item.is_file():
-        if item.suffix == '.sh' or item.suffix == '' or item.suffix == '.bat' or item.suffix == '.exe':
+        if item.suffix in ('.sh', '', '.bat', '.exe'):
             run_files[item.name] = item.name
-        if item.suffix == '.py' or item.suffix == '.cpp' or item.suffix == '.c' or item.suffix == '.rs' or item.suffix == '.asm' or item.suffix == '.h' or item.suffix == '.hpp' or item.suffix == '.java' or item.suffix == '.js':
+        if item.suffix  in ('.py', '.cpp', '.c', '.rs', '.asm', '.hpp', '.h', '.java', '.js'):
             code_files[item.name] = item.name
-        if item.suffix == '.zip' or item.suffix == '.rar' or item.suffix == '.7z' or item.suffix == '.tar.gz':
+        if item.suffix in ('.rar', '.zip', '.7z', '.') or item.suffixes == '.tar.gz':
             archives[item.name] = item.name
-        if item.suffix == '.jpg' or item.suffix == '.mp3' or item.suffix == '.png':
+        if item.suffix in ('.png', '.jpg', '.mp3'):
             pic_files[item.name] = item.name
     elif item.is_dir():
         dir[item.name] = item.name
