@@ -44,7 +44,7 @@ if len(pic_files):
     for i in pic_files:
         c += 1
         print(f"   {c} -", pic_files[i])
-    c = 0
+    c =0
 if len(dir) > 0:
     print("Dirs:")
     for i in dir:
